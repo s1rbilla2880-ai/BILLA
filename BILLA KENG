@@ -1,0 +1,674 @@
+local t1 = {}
+local t2 = {
+	value1 = game:GetService("TweenService"),
+	value2 = game:GetService("Lighting"),
+	value3 = game:GetService("Players")
+}
+
+game:GetService("SoundService")
+t2.value4 = game:GetService("TextChatService")
+
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+t2.value5 = t2.value3.LocalPlayer
+local v4
+if gethui then
+	v4 = gethui()
+else
+	t1.value3 = syn
+	t1.value1 = t1.value3
+
+	if t1.value3 then
+		t1.value1 = syn.protect_gui
+	end
+
+	if t1.value1 then
+		t1.value2 = Instance.new("ScreenGui")
+		syn.protect_gui(t1.value2)
+		t1.value4 = game:GetService("CoreGui")
+		t1.value2.Parent = t1.value4
+		v4 = t1.value2
+	else
+		v4 = t2.value5:FindFirstChildOfClass("PlayerGui")
+	end
+end
+t1.value2 = ReplicatedStorage:WaitForChild("RE", 5)
+t1.value4 = t1.value2 and t1.value2:WaitForChild("1RPNam1eTex1t", 5) or nil
+local value2 = t1.value2
+t2.value6 = t1.value4
+if t1.value2 then
+	value2 = t1.value2:WaitForChild("1RPNam1eColo1r", 5)
+end
+t2.value7 = value2 or nil
+local color3 = Color3.fromRGB(12, 10, 20)
+
+t2.value8 = Color3.fromRGB(26, 16, 38)
+t2.value9 = Color3.fromRGB(255, 0, 180)
+t2.value10 = Color3.fromRGB(140, 0, 255)
+
+local color3_2 = Color3.fromRGB(250, 240, 255)
+local color3_3 = Color3.fromRGB(160, 150, 180)
+
+t2.value11 = Instance.new("BlurEffect", t2.value2)
+t2.value11.Size = 0
+if v4:FindFirstChild("SHADOW v1 SPAMMER") then
+	v4["SHADOW ULTRA v1"]:Destroy()
+end
+t2.value12 = Instance.new("ScreenGui")
+t2.value12.Name = "SHADOW ULTRA SPAM v1"
+t2.value12.Parent = v4
+t2.value12.IgnoreGuiInset = true
+t2.value12.ResetOnSpawn = false
+local function v9(p1)
+	if not p1 then
+		return
+	end
+
+	local UIGradient = Instance.new("UIGradient", p1)
+
+	UIGradient.Color = ColorSequence.new({
+		ColorSequenceKeypoint.new(0, t2.value10),
+		ColorSequenceKeypoint.new(1, t2.value9)
+	})
+	task.spawn(function()
+		local n1 = 0
+
+		while true do
+			local v93 = p1
+
+			if v93 then
+				v93 = p1.Parent
+			end
+
+			if not v93 then
+				break
+			end
+
+			n1 = (n1 + 2) % 360
+			UIGradient.Rotation = n1
+			task.wait(0.02)
+		end
+	end)
+end
+t2.value13 = Instance.new("Frame", t2.value12)
+t2.value13.Size = UDim2.new(0, 440, 0, 260)
+t2.value13.Position = UDim2.new(0.5, -220, 0.5, -130)
+t2.value13.BackgroundColor3 = color3
+Instance.new("UICorner", t2.value13).CornerRadius = UDim.new(0, 14)
+t2.value14 = Instance.new("UIStroke", t2.value13)
+t2.value14.Thickness = 2
+v9(t2.value14)
+
+local TextLabel = Instance.new("TextLabel", t2.value13)
+
+TextLabel.Size = UDim2.new(1, 0, 0, 40)
+TextLabel.Position = UDim2.new(0, 0, 0, 30)
+TextLabel.Text = "SHADOW SPAMMER v1"
+TextLabel.Font = Enum.Font.GothamBlack
+TextLabel.TextColor3 = color3_2
+TextLabel.TextSize = 22
+TextLabel.BackgroundTransparency = 1
+local Frame = Instance.new("Frame", t2.value13)
+
+Frame.Size = UDim2.new(0.8, 0, 0, 6)
+Frame.Position = UDim2.new(0.1, 0, 0, 130)
+Frame.BackgroundColor3 = Color3.fromRGB(30, 20, 40)
+Instance.new("UICorner", Frame).CornerRadius = UDim.new(0, 3)
+t2.value15 = Instance.new("Frame", Frame)
+t2.value15.Size = UDim2.new(0, 0, 1, 0)
+t2.value15.BackgroundColor3 = t2.value9
+Instance.new("UICorner", t2.value15).CornerRadius = UDim.new(0, 3)
+t2.value16 = Instance.new("TextLabel", t2.value13)
+t2.value16.Size = UDim2.new(1, 0, 0, 20)
+t2.value16.Position = UDim2.new(0, 0, 0, 150)
+t2.value16.Text = "Status: Authenticating Matrix Arrays..."
+t2.value16.Font = Enum.Font.Code
+t2.value16.TextColor3 = color3_3
+t2.value16.TextSize = 11
+t2.value16.BackgroundTransparency = 1
+t2.value17 = Instance.new("Frame", t2.value12)
+t2.value17.Size = UDim2.new(0, 360, 0, 240)
+t2.value17.Position = UDim2.new(0.5, -180, 0.5, -120)
+t2.value17.BackgroundColor3 = color3
+t2.value17.BackgroundTransparency = 1
+t2.value17.Visible = false
+Instance.new("UICorner", t2.value17).CornerRadius = UDim.new(0, 18)
+t2.value18 = Instance.new("UIStroke", t2.value17)
+t2.value18.Thickness = 2.5
+t2.value18.Transparency = 1
+v9(t2.value18)
+
+local TextLabel2 = Instance.new("TextLabel", t2.value17)
+
+TextLabel2.Size = UDim2.new(1, 0, 0, 35)
+TextLabel2.Position = UDim2.new(0, 0, 0, 20)
+TextLabel2.Text = "SECURITY VERIFICATION"
+TextLabel2.Font = Enum.Font.GothamBlack
+TextLabel2.TextColor3 = color3_2
+TextLabel2.TextSize = 18
+TextLabel2.TextTransparency = 1
+TextLabel2.BackgroundTransparency = 1
+local TextLabel3 = Instance.new("TextLabel", t2.value17)
+
+TextLabel3.Size = UDim2.new(1, 0, 0, 20)
+TextLabel3.Position = UDim2.new(0, 0, 0, 50)
+TextLabel3.Text = "Enter your premium credential passport below"
+TextLabel3.Font = Enum.Font.GothamMedium
+TextLabel3.TextColor3 = color3_3
+TextLabel3.TextSize = 11
+TextLabel3.TextTransparency = 1
+TextLabel3.BackgroundTransparency = 1
+local TextBox = Instance.new("TextBox", t2.value17)
+
+TextBox.Size = UDim2.new(0.85, 0, 0, 45)
+TextBox.Position = UDim2.new(0.075, 0, 0, 95)
+TextBox.PlaceholderText = "ENTER ACCESS KEY..."
+TextBox.PlaceholderColor3 = Color3.fromRGB(110, 100, 130)
+TextBox.BackgroundColor3 = t2.value8
+TextBox.BackgroundTransparency = 1
+TextBox.TextColor3 = color3_2
+TextBox.TextTransparency = 1
+TextBox.Font = Enum.Font.Code
+TextBox.TextSize = 12
+TextBox.BorderSizePixel = 0
+Instance.new("UICorner", TextBox).CornerRadius = UDim.new(0, 10)
+
+local UIStroke = Instance.new("UIStroke", TextBox)
+
+UIStroke.Thickness = 1
+UIStroke.Color = Color3.fromRGB(60, 45, 80)
+UIStroke.Transparency = 1
+local TextButton = Instance.new("TextButton", t2.value17)
+
+TextButton.Size = UDim2.new(0.85, 0, 0, 45)
+TextButton.Position = UDim2.new(0.075, 0, 0, 165)
+TextButton.Text = "LORD SHADOW"
+TextButton.BackgroundColor3 = t2.value8
+TextButton.BackgroundTransparency = 1
+TextButton.TextColor3 = color3_2
+TextButton.TextTransparency = 1
+TextButton.Font = Enum.Font.GothamBlack
+TextButton.TextSize = 12
+Instance.new("UICorner", TextButton).CornerRadius = UDim.new(0, 10)
+
+local UIStroke2 = Instance.new("UIStroke", TextButton)
+
+UIStroke2.Thickness = 1.5
+UIStroke2.Transparency = 1
+v9(UIStroke2)
+t2.value19 = Instance.new("Frame", t2.value12)
+t2.value19.Size = UDim2.new(0, 340, 0, 340)
+t2.value19.Position = UDim2.new(0.5, -170, 0.5, -170)
+t2.value19.BackgroundColor3 = color3
+t2.value19.BackgroundTransparency = 1
+t2.value19.Visible = false
+Instance.new("UICorner", t2.value19).CornerRadius = UDim.new(0, 18)
+
+local UIStroke3 = Instance.new("UIStroke", t2.value19)
+
+UIStroke3.Thickness = 2.5
+UIStroke3.Transparency = 1
+v9(UIStroke3)
+t2.value20 = Instance.new("ImageLabel", t2.value19)
+t2.value20.Size = UDim2.new(0, 56, 0, 56)
+t2.value20.Position = UDim2.new(0, 25, 0, 25)
+t2.value20.BackgroundColor3 = t2.value8
+t2.value20.BackgroundTransparency = 1
+t2.value20.ImageTransparency = 1
+t2.value20.BorderSizePixel = 0
+Instance.new("UICorner", t2.value20).CornerRadius = UDim.new(0, 12)
+pcall(function()
+	t2.value20.Image = t2.value3:GetUserThumbnailAsync(t2.value5.UserId, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size150x150)
+end)
+
+local TextLabel4 = Instance.new("TextLabel", t2.value19)
+
+TextLabel4.Size = UDim2.new(0, 220, 0, 56)
+TextLabel4.Position = UDim2.new(0, 93, 0, 25)
+TextLabel4.Text = "Welcome,\n" .. t2.value5.DisplayName
+TextLabel4.Font = Enum.Font.GothamBold
+TextLabel4.TextColor3 = color3_2
+TextLabel4.TextSize = 16
+TextLabel4.TextTransparency = 1
+TextLabel4.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel4.BackgroundTransparency = 1
+local TextLabel5 = Instance.new("TextLabel", t2.value19)
+
+TextLabel5.Size = UDim2.new(1, -50, 0, 25)
+TextLabel5.Position = UDim2.new(0, 25, 0, 110)
+TextLabel5.Text = "The Ultimate Spammer made by SHADOW"
+TextLabel5.Font = Enum.Font.GothamMedium
+TextLabel5.TextColor3 = t2.value9
+TextLabel5.TextSize = 14
+TextLabel5.TextTransparency = 1
+TextLabel5.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel5.BackgroundTransparency = 1
+local TextLabel6 = Instance.new("TextLabel", t2.value19)
+
+TextLabel6.Size = UDim2.new(1, -50, 0, 20)
+TextLabel6.Position = UDim2.new(0, 25, 0, 135)
+TextLabel6.Text = "Made by SHADOW"
+TextLabel6.Font = Enum.Font.Code
+TextLabel6.TextColor3 = color3_3
+TextLabel6.TextSize = 12
+TextLabel6.TextTransparency = 1
+TextLabel6.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel6.BackgroundTransparency = 1
+local TextLabel7 = Instance.new("TextLabel", t2.value19)
+
+TextLabel7.Size = UDim2.new(1, -50, 0, 20)
+TextLabel7.Position = UDim2.new(0, 25, 0, 160)
+TextLabel7.Text = "this @ prefix is recommended to be used!"
+TextLabel7.Font = Enum.Font.GothamBold
+TextLabel7.TextColor3 = Color3.fromRGB(0, 220, 255)
+TextLabel7.TextSize = 12
+TextLabel7.TextTransparency = 1
+TextLabel7.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel7.BackgroundTransparency = 1
+local TextButton2 = Instance.new("TextButton", t2.value19)
+
+TextButton2.Size = UDim2.new(1, -50, 0, 50)
+TextButton2.Position = UDim2.new(0, 25, 0, 250)
+TextButton2.Text = "ENGAGE TRANSMISSION MATRIX"
+TextButton2.BackgroundColor3 = t2.value8
+TextButton2.BackgroundTransparency = 1
+TextButton2.TextColor3 = color3_2
+TextButton2.TextTransparency = 1
+TextButton2.Font = Enum.Font.GothamBlack
+TextButton2.TextSize = 13
+Instance.new("UICorner", TextButton2).CornerRadius = UDim.new(0, 10)
+
+local UIStroke4 = Instance.new("UIStroke", TextButton2)
+
+UIStroke4.Thickness = 1.5
+UIStroke4.Transparency = 1
+v9(UIStroke4)
+
+function t2.value21(p2)
+	p2.Visible = true
+	t2.value1:Create(p2, TweenInfo.new(0.4, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+		BackgroundTransparency = 0.25
+	}):Play()
+
+	local GetDescendants = p2.GetDescendants
+
+	for _, v in pairs(GetDescendants(p2)) do
+		if v:IsA("UIStroke") then
+			t2.value1:Create(v, TweenInfo.new(0.4, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+				Transparency = 0
+			}):Play()
+		elseif v:IsA("TextLabel") then
+			t2.value1:Create(v, TweenInfo.new(0.4, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+				TextTransparency = 0
+			}):Play()
+		else
+			local v55 = v:IsA("TextBox")
+
+			if not v55 then
+				v55 = v:IsA("TextButton")
+			end
+
+			if v55 then
+				t2.value1:Create(v, TweenInfo.new(0.4, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+					BackgroundTransparency = 0,
+					TextTransparency = 0
+				}):Play()
+			elseif v:IsA("ImageLabel") then
+				t2.value1:Create(v, TweenInfo.new(0.4, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+					BackgroundTransparency = 0.4,
+					ImageTransparency = 0
+				}):Play()
+			end
+		end
+	end
+end
+function t2.value22(p3)
+	local v46 = t2.value1:Create(p3, TweenInfo.new(0.35, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+		BackgroundTransparency = 1
+	})
+	local Play = v46.Play
+	local GetDescendants = p3.GetDescendants
+
+	Play(v46)
+
+	for _, v in pairs(GetDescendants(p3)) do
+		if v:IsA("UIStroke") then
+			t2.value1:Create(v, TweenInfo.new(0.35, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+				Transparency = 1
+			}):Play()
+		elseif v:IsA("TextLabel") then
+			t2.value1:Create(v, TweenInfo.new(0.35, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+				TextTransparency = 1
+			}):Play()
+		elseif v:IsA("TextBox") or v:IsA("TextButton") then
+			t2.value1:Create(v, TweenInfo.new(0.35, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+				BackgroundTransparency = 1,
+				TextTransparency = 1
+			}):Play()
+		elseif v:IsA("ImageLabel") then
+			t2.value1:Create(v, TweenInfo.new(0.35, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+				BackgroundTransparency = 1,
+				ImageTransparency = 1
+			}):Play()
+		end
+	end
+end
+t2.value23 = Instance.new("Frame", t2.value12)
+t2.value23.Visible = false
+t2.value23.Size = UDim2.new(0, 520, 0, 310)
+t2.value23.Position = UDim2.new(0.5, -260, 1, 50)
+t2.value23.BackgroundColor3 = color3
+Instance.new("UICorner", t2.value23).CornerRadius = UDim.new(0, 16)
+t2.value24 = Instance.new("UIStroke", t2.value23)
+t2.value24.Thickness = 2
+v9(t2.value24)
+
+local TextLabel8 = Instance.new("TextLabel", t2.value23)
+
+TextLabel8.Size = UDim2.new(1, -40, 0, 40)
+TextLabel8.Position = UDim2.new(0, 20, 0, 12)
+TextLabel8.Text = "⚡ SHADOW (namaste ZAMAZU papa🔥) // SYSTEM CORE"
+TextLabel8.Font = Enum.Font.GothamBlack
+TextLabel8.TextColor3 = color3_2
+TextLabel8.TextSize = 17
+TextLabel8.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel8.BackgroundTransparency = 1
+local Frame2 = Instance.new("Frame", t2.value23)
+
+Frame2.Size = UDim2.new(0, 310, 0, 140)
+Frame2.Position = UDim2.new(0, 20, 0, 65)
+Frame2.BackgroundTransparency = 1
+local UIGridLayout = Instance.new("UIGridLayout", Frame2)
+
+UIGridLayout.CellSize = UDim2.new(0, 145, 0, 55)
+UIGridLayout.CellPadding = UDim2.new(0, 15, 0, 15)
+t2.value25 = {}
+for i = 1, 4 do
+	t1.value6 = Instance.new("Frame", Frame2)
+	t1.value6.BackgroundColor3 = t2.value8
+
+	local UICorner = Instance.new("UICorner", t1.value6)
+
+	t1.value8 = UDim.new(0, 8)
+	UICorner.CornerRadius = t1.value8
+
+	local UIStroke5 = Instance.new("UIStroke", t1.value6)
+
+	UIStroke5.Thickness = 1
+	t1.value8 = Color3.fromRGB(55, 38, 75)
+	UIStroke5.Color = t1.value8
+	t1.value7 = Instance.new("TextBox", t1.value6)
+
+	local uDim2 = UDim2.new(1, -20, 1, 0)
+
+	t1.value7.Size = uDim2
+
+	local uDim2_2 = UDim2.new(0, 10, 0, 0)
+
+	t1.value7.Position = uDim2_2
+	t1.value7.PlaceholderText = "TARGET " .. i
+
+	local color3_4 = Color3.fromRGB(115, 100, 135)
+
+	t1.value7.PlaceholderColor3 = color3_4
+	t1.value7.BackgroundColor3 = t2.value8
+	t1.value7.BackgroundTransparency = 1
+	t1.value7.TextColor3 = color3_2
+	t1.value8 = Enum.Font.GothamBold
+	t1.value7.Font = t1.value8
+	t1.value7.TextSize = 11
+	t1.value7.BorderSizePixel = 0
+	t1.value5 = t2.value25
+	t1.value5[i] = t1.value7
+end
+local Frame3 = Instance.new("Frame", t2.value23)
+
+Frame3.Size = UDim2.new(0, 155, 0, 140)
+Frame3.Position = UDim2.new(0, 345, 0, 65)
+Frame3.BackgroundColor3 = Color3.fromRGB(18, 14, 28)
+Instance.new("UICorner", Frame3).CornerRadius = UDim.new(0, 10)
+
+local UIStroke6 = Instance.new("UIStroke", Frame3)
+
+UIStroke6.Thickness = 1
+UIStroke6.Color = Color3.fromRGB(65, 40, 95)
+
+local TextLabel9 = Instance.new("TextLabel", Frame3)
+
+TextLabel9.Size = UDim2.new(1, 0, 0, 25)
+TextLabel9.Position = UDim2.new(0, 0, 0, 12)
+TextLabel9.Text = "RUNTIME DELAY"
+TextLabel9.Font = Enum.Font.GothamBlack
+TextLabel9.TextColor3 = color3_3
+TextLabel9.TextSize = 10
+TextLabel9.BackgroundTransparency = 1
+t2.value26 = Instance.new("TextBox", Frame3)
+t2.value26.Size = UDim2.new(0.8, 0, 0, 40)
+t2.value26.Position = UDim2.new(0.1, 0, 0, 42)
+t2.value26.Text = "0.8"
+t2.value26.PlaceholderText = "0.8"
+t2.value26.BackgroundColor3 = t2.value8
+t2.value26.TextColor3 = t2.value9
+t2.value26.Font = Enum.Font.Code
+t2.value26.TextSize = 16
+t2.value26.BorderSizePixel = 0
+t1.value5 = Instance.new("UICorner", t2.value26)
+t1.value5.CornerRadius = UDim.new(0, 6)
+t1.value5 = Instance.new("UIStroke", t2.value26)
+t1.value5.Thickness = 1
+t1.value5.Color = Color3.fromRGB(90, 45, 120)
+t1.value6 = Instance.new("TextButton", t2.value23)
+t2.value27 = t1.value6
+t2.value27.Size = UDim2.new(1, -40, 0, 55)
+t2.value27.Position = UDim2.new(0, 20, 0, 230)
+t2.value27.Text = "START SHADOW SPAMMER"
+t2.value27.BackgroundColor3 = t2.value8
+t2.value27.TextColor3 = t2.value9
+t2.value27.Font = Enum.Font.GothamBlack
+t2.value27.TextSize = 14
+Instance.new("UICorner", t2.value27).CornerRadius = UDim.new(0, 10)
+
+local UIStroke7 = Instance.new("UIStroke", t2.value27)
+
+UIStroke7.Thickness = 1.5
+v9(UIStroke7)
+t1.value7 = Instance.new("Frame", t2.value12)
+t2.value28 = t1.value7
+t2.value28.Visible = false
+t2.value28.Size = UDim2.new(0, 170, 0, 310)
+t2.value28.Position = UDim2.new(0.5, -445, 1, 50)
+t2.value28.BackgroundColor3 = color3
+t1.value8 = Instance.new("UICorner", t2.value28)
+t1.value8.CornerRadius = UDim.new(0, 16)
+t1.value8 = Instance.new("UIStroke", t2.value28)
+t2.value29 = t1.value8
+t2.value29.Thickness = 2
+v9(t2.value29)
+
+local UIListLayout = Instance.new("UIListLayout", t2.value28)
+
+UIListLayout.Padding = UDim.new(0, 6)
+UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+t2.value30 = false
+t2.value31 = false
+t2.value32 = {
+	"///===///",
+	"@",
+	"+++---+++"
+}
+t2.value33 = t2.value32[1]
+
+for _, v in pairs(t2.value32) do
+	local v41 = v
+	local TextButton3 = Instance.new("TextButton", t2.value28)
+
+	TextButton3.Size = UDim2.new(0.85, 0, 0, 32)
+	TextButton3.Text = v41
+	TextButton3.BackgroundColor3 = t2.value8
+	TextButton3.TextColor3 = t2.value9
+	TextButton3.Font = Enum.Font.Code
+	TextButton3.TextSize = 13
+	Instance.new("UICorner", TextButton3).CornerRadius = UDim.new(0, 6)
+	TextButton3.MouseButton1Click:Connect(function()
+		t2.value33 = v41
+	end)
+end
+t2.value34 = Instance.new("TextBox", t2.value28)
+t2.value34.Size = UDim2.new(0.85, 0, 0, 32)
+t2.value34.PlaceholderText = "CUSTOM PRE..."
+t2.value34.PlaceholderColor3 = Color3.fromRGB(110, 100, 130)
+t2.value34.BackgroundColor3 = t2.value8
+t2.value34.TextColor3 = color3_2
+t2.value34.Font = Enum.Font.Code
+t2.value34.TextSize = 12
+Instance.new("UICorner", t2.value34).CornerRadius = UDim.new(0, 6)
+t2.value34.FocusLost:Connect(function()
+	if t2.value34.Text ~= "" then
+		t2.value33 = t2.value34.Text
+	end
+end)
+t2.value35 = Instance.new("TextButton", t2.value28)
+t2.value35.Size = UDim2.new(0.85, 0, 0, 32)
+t2.value35.Text = "EMOJI: OFF"
+t2.value35.BackgroundColor3 = Color3.fromRGB(35, 15, 25)
+t2.value35.TextColor3 = Color3.fromRGB(240, 200, 220)
+t2.value35.Font = Enum.Font.GothamBold
+t2.value35.TextSize = 11
+Instance.new("UICorner", t2.value35).CornerRadius = UDim.new(0, 6)
+t2.value36 = Instance.new("TextButton", t2.value28)
+t2.value36.Size = UDim2.new(0.85, 0, 0, 32)
+t2.value36.Text = "CYCLE: OFF"
+t2.value36.BackgroundColor3 = Color3.fromRGB(35, 15, 25)
+t2.value36.TextColor3 = Color3.fromRGB(240, 200, 220)
+t2.value36.Font = Enum.Font.GothamBold
+t2.value36.TextSize = 11
+Instance.new("UICorner", t2.value36).CornerRadius = UDim.new(0, 6)
+t2.value35.MouseButton1Click:Connect(function()
+	t2.value30 = not t2.value30
+	t2.value35.Text = not t2.value30 and "EMOJI: OFF" or "EMOJI: ON"
+
+	local value35 = t2.value35
+	local value30 = t2.value30
+
+	if value30 then
+		value30 = Color3.fromRGB(15, 35, 25)
+	end
+
+	if not value30 then
+		value30 = Color3.fromRGB(35, 15, 25)
+	end
+
+	value35.BackgroundColor3 = value30
+
+	local value35_2 = t2.value35
+	local v59 = t2.value30 and t2.value9
+
+	if not v59 then
+		v59 = Color3.fromRGB(240, 200, 220)
+	end
+
+	value35_2.TextColor3 = v59
+end)
+t2.value36.MouseButton1Click:Connect(function()
+	t2.value31 = not t2.value31
+	t2.value36.Text = not t2.value31 and "CYCLE: OFF" or "CYCLE: ON"
+
+	local value36 = t2.value36
+	local value31 = t2.value31
+
+	if value31 then
+		value31 = Color3.fromRGB(15, 35, 25)
+	end
+
+	if not value31 then
+		value31 = Color3.fromRGB(35, 15, 25)
+	end
+
+	value36.BackgroundColor3 = value31
+
+	local value36_2 = t2.value36
+	local v63 = t2.value31 and t2.value9
+
+	if not v63 then
+		v63 = Color3.fromRGB(240, 200, 220)
+	end
+
+	value36_2.TextColor3 = v63
+end)
+t2.value37 = false
+t2.value38 = {
+	"SPELL",
+	"GODLY BEAM",
+	"POWER",
+	"SHADOW",
+	"GODZILLA",
+	"NOVA",
+	"FUN FACT",
+	"WAVE",
+	"DARK POWER",
+	"VOID WORM",
+	"VOID",
+	"PARALLEL",
+	"HYPER",
+	"DIMENSION",
+	"WAVE",
+	"FRAUD"
+}
+t2.value39 = {
+	"😫",
+	"😑",
+	"😒",
+	"🥀",
+	"🔥",
+	"💀",
+	"🌪\239\184\143",
+	"✨"
+}
+function t2.value40(p4)
+	local RBXGeneral = t2.value4.TextChannels:FindFirstChild("RBXGeneral")
+
+	if RBXGeneral then
+		pcall(function()
+			RBXGeneral:SendAsync(p4)
+		end)
+	end
+end
+t2.value27.MouseButton1Click:Connect(function()
+	t2.value37 = not t2.value37
+	t2.value27.Text = not t2.value37 and "START SHADOW v1 ULTRA" or "TERMINATE SYSTEM"
+
+	local value27 = t2.value27
+	local value37 = t2.value37
+
+	if value37 then
+		value37 = Color3.fromRGB(255, 40, 40)
+	end
+
+	value27.BackgroundColor3 = value37 or t2.value8
+
+	if t2.value37 then
+		task.spawn(function()
+			local n2 = 1
+
+			while t2.value37 do
+				local v95 = tonumber(t2.value26.Text) or 0.8
+
+				for _, v in ipairs(t2.value25) do
+					if not t2.value37 then
+						break
+					end
+
+					if v.Text ~= "" then
+						local value33 = t2.value33
+
+						if t2.value31 then
+							value33 = t2.value32[n2]
+							n2 = n2 >= #t2.value32 and 1 or n2 + 1
+						end
+
+						local v99 = value33 ~= "@" and 80 or 110
+						local v100 = string.rep(value33, (math.ceil(v99 / #value33))):sub(1, v99)
+						local s1 = ""
+
+				
